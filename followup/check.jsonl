@@ -1,0 +1,21 @@
+{"inversion_and_source_error": 0.0, "east_part_norms": [3.9597979746446663, 3.9597979746446663]}
+{"k": "G", "h": 0.0, "embedding_error": 0.0}
+{"k": "G", "eta": -1, "rank": 30, "inversion_error": 1.1102230246251565e-16, "energy_error": 8.881784197001252e-16, "residual": 9.587248494991093e-14}
+{"k": "G", "eta": 1, "rank": 42, "inversion_error": 1.1102230246251565e-16, "energy_error": 8.881784197001252e-16, "residual": 4.437767869684693e-13}
+{"k": "G", "h": 0.0, "dim": 69828, "action_error": 2.842170943040401e-14, "commutator_error": 1.7763568394002505e-14}
+{"k": "X", "h": 0.0, "embedding_error": 1.2123384787296905e-16}
+{"k": "X", "eta": -1, "rank": 34, "inversion_error": 1.1102230246251565e-16, "energy_error": 0.0, "residual": 2.273544798260582e-15}
+{"k": "X", "eta": 1, "rank": 38, "inversion_error": 1.1102230246251565e-16, "energy_error": 6.217248937900877e-15, "residual": 4.050651564367597e-13}
+{"k": "X", "h": 0.0, "dim": 69828, "action_error": 2.8421711434373845e-14, "commutator_error": 1.4210854715202004e-14}
+{"k": "M", "h": 0.0, "embedding_error": 1.8185077180945357e-16}
+{"k": "M", "eta": -1, "rank": 38, "inversion_error": 1.1102230246251565e-16, "energy_error": 8.881784197001252e-16, "residual": 2.9299276335275237e-12}
+{"k": "M", "eta": 1, "rank": 34, "inversion_error": 1.1102230246251565e-16, "energy_error": 0.0, "residual": 2.1127545002857845e-12}
+{"k": "M", "h": 0.0, "dim": 69828, "action_error": 2.1351908233109122e-14, "commutator_error": 1.4210854715202004e-14}
+{"k": "N", "h": 0.0, "embedding_error": 1.2123384787296905e-16}
+{"k": "N", "h": 0.0, "dim": 69828, "action_error": 2.1610313646285627e-14}
+{"k": "N", "h": 0.01, "embedding_error": 1.214306433183765e-16}
+{"k": "N", "h": 0.01, "dim": 69828, "action_error": 3.1776437161565096e-14}
+{"k": "X", "h": 0.01, "embedding_error": 1.214306433183765e-16}
+{"k": "X", "h": 0.01, "dim": 69828, "action_error": 3.5583297439758165e-14}
+{"k": "M", "h": 0.01, "embedding_error": 2.426444462022559e-16}
+{"k": "M", "h": 0.01, "dim": 69828, "action_error": 2.1610313646285627e-14}
