@@ -17,3 +17,7 @@ python3 -IB multiplicity/overlap.py
 ```
 
 These commands check the stored tridiagonal arithmetic and the conditional overlap calculation. For actual many-body CPU runs, use the commands in the two linked guides, each run in its own directory. Set BASE to an absolute path to the unpacked pinned commit. The only nonstandard dependencies are NumPy, SciPy and Numba. [Work log and selected tool records](log.md).
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
